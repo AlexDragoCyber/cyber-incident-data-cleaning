@@ -1,0 +1,13 @@
+Incident_ID,Incident_Type,Severity,Status,Days_To_Resolve
+INC001,Phishing,Medium,Resolved,3.0
+INC002,Malware,High,Investigating,7.0
+INC003,Ransomware,High,Open,12.0
+INC004,Weak Password,Low,Resolved,1.0
+INC005,Data Breach,High,Open,15.0
+INC006,Phishing,Medium,Resolved,4.0
+INC007,Malware,Unknown,Resolved,5.0
+INC008,Unknown,Medium,Open,6.0
+INC009,Weak Password,Low,Resolved,7.7272727272727275
+INC010,Ransomware,High,Investigating,10.0
+INC011,Data Breach,High,Open,20.0
+INC012,Phishing,Medium,Resolved,2.0
